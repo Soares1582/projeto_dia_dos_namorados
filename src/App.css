@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  background: #0f0a0a;
+  font-family: sans-serif;
+}
+
+/* queda de corações */
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
